@@ -1,2 +1,8 @@
-# merhaba-github
-Github'ı öğrenirken oluşturduğum ilk depo.
+# Merhaba GitHub
+Bu depo, GitHub’ı öğrenirken
+oluşturduğum ilk depo.
+## Hakkımda
+- **Bölüm:** Bilgisayar Muhendisligi
+- **En çok merak ettiğim konu:** Is bulabilcek miyim?
+## Bu depoda neler var?
+- [İlk programım](kodlar/merhaba.py)

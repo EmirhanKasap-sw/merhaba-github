@@ -6,3 +6,5 @@ oluşturduğum ilk depo.
 - **En çok merak ettiğim konu:** Is bulabilcek miyim?
 ## Bu depoda neler var?
 - [İlk programım](kodlar/merhaba.cpp)
+![Ekran Goruntusu] (Ekran görüntüsü 2026-11-30 004032.png)
+

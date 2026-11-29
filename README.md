@@ -5,4 +5,4 @@ oluşturduğum ilk depo.
 - **Bölüm:** Bilgisayar Muhendisligi
 - **En çok merak ettiğim konu:** Is bulabilcek miyim?
 ## Bu depoda neler var?
-- [İlk programım](kodlar/merhaba.py)
+- [İlk programım](kodlar/merhaba.cpp)
